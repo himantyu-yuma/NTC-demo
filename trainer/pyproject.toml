@@ -1,0 +1,10 @@
+[project]
+name = "trainer"
+version = "0.1.0"
+description = "Neural Texture (shared MLP decoder) trainer for the 2D furniture demo"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "pillow>=13.0.0",
+    "torch>=2.15.0",
+]
