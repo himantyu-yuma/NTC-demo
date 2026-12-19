@@ -57,3 +57,6 @@ Thumbs.db
 # Claude Code のローカル設定
 .claude/settings.local.json
 .cc-writes/
+
+# Unity のビルド時の一時フォルダ
+/.utmp/
