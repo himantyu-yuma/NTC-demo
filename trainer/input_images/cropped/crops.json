@@ -1,0 +1,314 @@
+{
+  "bed_type_a": {
+    "x": 112,
+    "y": 122,
+    "side": 1823,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      204,
+      345,
+      1844,
+      1721
+    ]
+  },
+  "bed_type_b": {
+    "x": 112,
+    "y": 132,
+    "side": 1825,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      203,
+      292,
+      1845,
+      1796
+    ]
+  },
+  "bed_type_c": {
+    "x": 112,
+    "y": 132,
+    "side": 1823,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      204,
+      345,
+      1844,
+      1742
+    ]
+  },
+  "bed_type_d": {
+    "x": 112,
+    "y": 122,
+    "side": 1822,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      204,
+      345,
+      1843,
+      1721
+    ]
+  },
+  "bookshelf_type_a": {
+    "x": 216,
+    "y": 225,
+    "side": 1616,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      559,
+      306,
+      1488,
+      1760
+    ]
+  },
+  "bookshelf_type_b": {
+    "x": 168,
+    "y": 178,
+    "side": 1712,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      550,
+      264,
+      1498,
+      1804
+    ]
+  },
+  "bookshelf_type_c": {
+    "x": 262,
+    "y": 264,
+    "side": 1522,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      468,
+      340,
+      1579,
+      1709
+    ]
+  },
+  "bookshelf_type_d": {
+    "x": 246,
+    "y": 256,
+    "side": 1553,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      593,
+      334,
+      1452,
+      1731
+    ]
+  },
+  "low_table_type_a": {
+    "x": 310,
+    "y": 352,
+    "side": 1429,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      382,
+      578,
+      1668,
+      1555
+    ]
+  },
+  "low_table_type_b": {
+    "x": 228,
+    "y": 235,
+    "side": 1590,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      308,
+      491,
+      1739,
+      1569
+    ]
+  },
+  "low_table_type_c": {
+    "x": 400,
+    "y": 488,
+    "side": 1247,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      463,
+      658,
+      1585,
+      1566
+    ]
+  },
+  "low_table_type_d": {
+    "x": 76,
+    "y": 171,
+    "side": 1895,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      171,
+      517,
+      1876,
+      1720
+    ]
+  },
+  "rug_type_a": {
+    "x": 110,
+    "y": 132,
+    "side": 1826,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      202,
+      580,
+      1845,
+      1510
+    ]
+  },
+  "rug_type_b": {
+    "x": 200,
+    "y": 218,
+    "side": 1648,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      282,
+      658,
+      1765,
+      1426
+    ]
+  },
+  "rug_type_c": {
+    "x": 166,
+    "y": 170,
+    "side": 1717,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      252,
+      604,
+      1797,
+      1454
+    ]
+  },
+  "rug_type_d": {
+    "x": 68,
+    "y": 82,
+    "side": 1923,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      165,
+      589,
+      1895,
+      1497
+    ]
+  },
+  "sofa_type_a": {
+    "x": 124,
+    "y": 140,
+    "side": 1799,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      214,
+      400,
+      1833,
+      1680
+    ]
+  },
+  "sofa_type_b": {
+    "x": 120,
+    "y": 140,
+    "side": 1803,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      210,
+      401,
+      1832,
+      1682
+    ]
+  },
+  "sofa_type_c": {
+    "x": 112,
+    "y": 162,
+    "side": 1822,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      204,
+      479,
+      1843,
+      1666
+    ]
+  },
+  "sofa_type_d": {
+    "x": 122,
+    "y": 142,
+    "side": 1800,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      212,
+      401,
+      1832,
+      1683
+    ]
+  },
+  "stool_type_a": {
+    "x": 502,
+    "y": 586,
+    "side": 1044,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      695,
+      638,
+      1352,
+      1577
+    ]
+  },
+  "stool_type_b": {
+    "x": 342,
+    "y": 446,
+    "side": 1363,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      536,
+      514,
+      1511,
+      1740
+    ]
+  },
+  "stool_type_c": {
+    "x": 256,
+    "y": 256,
+    "side": 1569,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      616,
+      335,
+      1465,
+      1747
+    ]
+  },
+  "stool_type_d": {
+    "x": 450,
+    "y": 560,
+    "side": 1147,
+    "source_width": 2048,
+    "source_height": 2048,
+    "bbox": [
+      553,
+      618,
+      1493,
+      1650
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "backgroundWidth": 1530,
+  "backgroundHeight": 2720,
+  "defaultRoom": [
+    "rug_type_a",
+    "bed_type_a",
+    "bookshelf_type_a",
+    "sofa_type_a",
+    "low_table_type_a",
+    "stool_type_a"
+  ],
+  "items": [
+    {
+      "name": "bed_type_a",
+      "kind": "bed",
+      "centerX": 0.57589,
+      "centerY": 0.35635,
+      "size": 0.39906,
+      "order": 1
+    },
+    {
+      "name": "bed_type_b",
+      "kind": "bed",
+      "centerX": 0.57611,
+      "centerY": 0.34847,
+      "size": 0.3995,
+      "order": 1
+    },
+    {
+      "name": "bed_type_c",
+      "kind": "bed",
+      "centerX": 0.57589,
+      "centerY": 0.35499,
+      "size": 0.39906,
+      "order": 1
+    },
+    {
+      "name": "bed_type_d",
+      "kind": "bed",
+      "centerX": 0.57589,
+      "centerY": 0.35628,
+      "size": 0.39884,
+      "order": 1
+    },
+    {
+      "name": "bookshelf_type_a",
+      "kind": "bookshelf",
+      "centerX": 0.8831,
+      "centerY": 0.39121,
+      "size": 0.31137,
+      "order": 2
+    },
+    {
+      "name": "bookshelf_type_b",
+      "kind": "bookshelf",
+      "centerX": 0.883,
+      "centerY": 0.38655,
+      "size": 0.32987,
+      "order": 2
+    },
+    {
+      "name": "bookshelf_type_c",
+      "kind": "bookshelf",
+      "centerX": 0.8829,
+      "centerY": 0.39587,
+      "size": 0.29326,
+      "order": 2
+    },
+    {
+      "name": "bookshelf_type_d",
+      "kind": "bookshelf",
+      "centerX": 0.883,
+      "centerY": 0.39429,
+      "size": 0.29923,
+      "order": 2
+    },
+    {
+      "name": "low_table_type_a",
+      "kind": "low_table",
+      "centerX": 0.5049,
+      "centerY": 0.57915,
+      "size": 0.28002,
+      "order": 4
+    },
+    {
+      "name": "low_table_type_b",
+      "kind": "low_table",
+      "centerX": 0.50491,
+      "centerY": 0.57953,
+      "size": 0.28041,
+      "order": 4
+    },
+    {
+      "name": "low_table_type_c",
+      "kind": "low_table",
+      "centerX": 0.5049,
+      "centerY": 0.5829,
+      "size": 0.24436,
+      "order": 4
+    },
+    {
+      "name": "low_table_type_d",
+      "kind": "low_table",
+      "centerX": 0.505,
+      "centerY": 0.58129,
+      "size": 0.28964,
+      "order": 4
+    },
+    {
+      "name": "rug_type_a",
+      "kind": "rug",
+      "centerX": 0.50488,
+      "centerY": 0.598,
+      "size": 0.43344,
+      "order": 0
+    },
+    {
+      "name": "rug_type_b",
+      "kind": "rug",
+      "centerX": 0.50512,
+      "centerY": 0.598,
+      "size": 0.39119,
+      "order": 0
+    },
+    {
+      "name": "rug_type_c",
+      "kind": "rug",
+      "centerX": 0.505,
+      "centerY": 0.59793,
+      "size": 0.40757,
+      "order": 0
+    },
+    {
+      "name": "rug_type_d",
+      "kind": "rug",
+      "centerX": 0.50488,
+      "centerY": 0.59807,
+      "size": 0.45646,
+      "order": 0
+    },
+    {
+      "name": "sofa_type_a",
+      "kind": "sofa",
+      "centerX": 0.33,
+      "centerY": 0.50968,
+      "size": 0.34113,
+      "order": 3
+    },
+    {
+      "name": "sofa_type_b",
+      "kind": "sofa",
+      "centerX": 0.33009,
+      "centerY": 0.50968,
+      "size": 0.34189,
+      "order": 3
+    },
+    {
+      "name": "sofa_type_c",
+      "kind": "sofa",
+      "centerX": 0.32991,
+      "centerY": 0.51475,
+      "size": 0.34549,
+      "order": 3
+    },
+    {
+      "name": "sofa_type_d",
+      "kind": "sofa",
+      "centerX": 0.33,
+      "centerY": 0.50963,
+      "size": 0.34132,
+      "order": 3
+    },
+    {
+      "name": "stool_type_a",
+      "kind": "stool",
+      "centerX": 0.82106,
+      "centerY": 0.63067,
+      "size": 0.13189,
+      "order": 5
+    },
+    {
+      "name": "stool_type_b",
+      "kind": "stool",
+      "centerX": 0.821,
+      "centerY": 0.63266,
+      "size": 0.12398,
+      "order": 5
+    },
+    {
+      "name": "stool_type_c",
+      "kind": "stool",
+      "centerX": 0.821,
+      "centerY": 0.62133,
+      "size": 0.16848,
+      "order": 5
+    },
+    {
+      "name": "stool_type_d",
+      "kind": "stool",
+      "centerX": 0.82105,
+      "centerY": 0.63647,
+      "size": 0.10868,
+      "order": 5
+    }
+  ]
+}

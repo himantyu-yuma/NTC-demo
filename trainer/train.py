@@ -304,7 +304,7 @@ def pick_device(name: str) -> torch.device:
 
 def main():
     parser = argparse.ArgumentParser(description="Neural Texture (共有 MLP) の学習と書き出し")
-    parser.add_argument("--input", type=Path, default=ROOT / "input_images")
+    parser.add_argument("--input", type=Path, default=ROOT / "input_images" / "cropped")
     parser.add_argument("--output", type=Path, default=ROOT / "output")
     parser.add_argument("--size", type=int, default=512, help="学習時の画像解像度")
     parser.add_argument("--hidden-dim", type=int, default=16, help="MLP の隠れ層の幅 (検証用: 12, 24, 32)")
@@ -324,7 +324,7 @@ def main():
 
     paths = sorted(args.input.glob("*.png"))
     if not paths:
-        raise SystemExit(f"{args.input} に PNG がありません。make_dummy_images.py でダミー画像を生成できます。")
+        raise SystemExit(f"{args.input} に PNG がありません。先に prepare_images.py を実行してください。")
     names = [p.stem for p in paths]
     print(f"device: {device} / images: {len(paths)} / size: {args.size} / hidden_dim: {args.hidden_dim} / "
           f"latent: {args.hi_res}+{args.lo_res}")
